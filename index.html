@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Практический курс по вайб-кодингу на Claude Code. Собери MVP, внутреннюю CRM или парсер без знания синтаксиса — управляй ИИ-агентами как опытный тимлид." />
+  <meta property="og:title" content="Архитектор на Claude Code — курс по вайб-кодингу" />
+  <meta property="og:description" content="Освой вайб-кодинг за 4 недели. 12 модулей, 5 готовых шаблонов и личный разбор проекта с ментором-разработчиком." />
+  <meta property="og:type" content="website" />
+  <title>Архитектор на Claude Code — курс по вайб-кодингу</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23FF5A1F'/%3E%3Cpath d='M16 6v20M6 16h20M9 9l14 14M23 9L9 23' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Основная навигация">
+      <a class="logo" href="#top" aria-label="Архитектор на Claude Code — на главную">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5v19M2.5 12h19M5.2 5.2l13.6 13.6M18.8 5.2L5.2 18.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="logo-text">Архитектор<span>на Claude Code</span></span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#problems">Проблемы</a>
+        <a href="#solution">Решение</a>
+        <a href="#program">Программа</a>
+        <a href="#pricing">Стоимость</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="nav-phone" href="tel:+79393283812">+7 (939) 328-38-12</a>
+        <button class="btn btn-primary btn-sm js-open-modal" type="button">
+          Забрать курс
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#problems">Проблемы</a>
+      <a href="#solution">Решение</a>
+      <a href="#program">Программа</a>
+      <a href="#pricing">Стоимость</a>
+      <a href="#faq">FAQ</a>
+      <button class="btn btn-primary js-open-modal" type="button">Забрать курс за 29 999 ₽</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+      <div class="orb orb-1" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="orb orb-2" data-parallax="-0.08" aria-hidden="true"></div>
+      <div class="orb orb-3" data-parallax="0.06" aria-hidden="true"></div>
+
+      <div class="container hero-intro">
+        <div class="eyebrow reveal">
+          <span class="dot"></span>
+          Практический курс по вайб-кодингу
+        </div>
+
+        <h1 id="hero-title" class="reveal" style="--d:80ms">
+          Освой <span class="grad">вайб-кодинг.</span><br />
+          Управляй ИИ-агентами<br />
+          как тимлид.
+        </h1>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-lead reveal" style="--d:160ms">
+            Не нужно знать синтаксис. Мы научим ставить задачи ИИ так, чтобы код работал с первого раза.
+            Хватит откладывать идеи из-за дорогого найма разработчиков — собери MVP или внутреннюю CRM,
+            которую можно сразу внедрять в компанию или продавать клиентам.
+          </p>
+
+          <div class="hero-actions reveal" style="--d:240ms">
+            <button class="btn btn-primary btn-lg js-open-modal" type="button">
+              Забрать курс за 29 999 ₽
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <a class="btn btn-ghost btn-lg" href="#program">
+              Смотреть программу
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-assurance reveal" style="--d:320ms">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Гарантия возврата 100%
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              Доступ сразу после оплаты
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12L13 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              Осталось 14 мест
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:200ms">
+          <div class="workspace">
+            <div class="workspace-glow" aria-hidden="true"></div>
+            <div class="terminal">
+              <div class="terminal-bar">
+                <span class="t-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="t-path">~/projects/crm</span>
+                <span class="t-badge">claude code</span>
+              </div>
+              <div class="terminal-body">
+                <div class="t-line">
+                  <span class="t-prompt">❯</span>
+                  <span class="t-cmd">Собери внутреннюю CRM для отдела продаж</span>
+                  <span class="t-caret" aria-hidden="true"></span>
+                </div>
+                <div class="t-line t-dim"><span class="t-prompt"> </span>с воронкой, ролями и дашбордом</div>
+
+                <div class="t-log" style="--i:1"><span class="t-ok">✓</span> Прочитал структуру проекта <span class="t-meta">42 файла</span></div>
+                <div class="t-log" style="--i:2"><span class="t-ok">✓</span> Спроектировал схему базы данных</div>
+                <div class="t-log" style="--i:3"><span class="t-ok">✓</span> Написал API и интерфейс <span class="t-meta">24 файла</span></div>
+                <div class="t-log" style="--i:4"><span class="t-ok">✓</span> Запустил тесты <span class="t-pass">18/18 passed</span></div>
+                <div class="t-log t-done" style="--i:5"><span class="t-ok">✓</span> CRM собрана и готова к запуску</div>
+
+                <div class="t-result">
+                  <span class="t-cursor" aria-hidden="true"></span>
+                  <span>Готово. Следующий шаг — деплой.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="workspace-foot">
+              <div class="wf-item"><span>Фронтенд</span><b>React</b></div>
+              <div class="wf-item"><span>База данных</span><b>Postgres</b></div>
+              <div class="wf-item"><span>Проверка</span><b class="accent">18/18</b></div>
+            </div>
+          </div>
+
+          <div class="float-chip chip-1" aria-hidden="true">
+            <span class="chip-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M18 16l.9 2.1L21 19l-2.1.9L18 22l-.9-2.1L15 19l2.1-.9L18 16z" fill="currentColor"/></svg>
+            </span>
+            Промпт-архитектор
+          </div>
+          <div class="float-chip chip-2" aria-hidden="true">
+            <span class="chip-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12L13 2z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            </span>
+            MVP за 2 недели
+          </div>
+          <div class="float-chip chip-3" aria-hidden="true">
+            <span class="chip-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            Тесты 18/18
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats glass reveal" style="--d:120ms">
+          <div class="stat">
+            <strong><span data-count="12">12</span></strong>
+            <span>модулей full-stack</span>
+          </div>
+          <div class="stat">
+            <strong><span data-count="5">5</span></strong>
+            <span>готовых шаблонов</span>
+          </div>
+          <div class="stat">
+            <strong><span data-count="2">2</span> нед.</strong>
+            <span>до первого MVP</span>
+          </div>
+          <div class="stat">
+            <strong><span data-count="100">100</span>%</strong>
+            <span>гарантия возврата</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>12 модулей</span><i></i>
+          <span>5 готовых шаблонов</span><i></i>
+          <span>личный разбор с ментором</span><i></i>
+          <span>промпты-архитекторы</span><i></i>
+          <span>гарантия возврата 100%</span><i></i>
+          <span>старт 20 ноября</span><i></i>
+        </div>
+        <div class="marquee-group">
+          <span>12 модулей</span><i></i>
+          <span>5 готовых шаблонов</span><i></i>
+          <span>личный разбор с ментором</span><i></i>
+          <span>промпты-архитекторы</span><i></i>
+          <span>гарантия возврата 100%</span><i></i>
+          <span>старт 20 ноября</span><i></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PROBLEMS ================= -->
+    <section class="section problems" id="problems" aria-labelledby="problems-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <div class="eyebrow reveal"><span class="dot"></span> Почему буксует</div>
+            <h2 class="reveal" id="problems-title" style="--d:60ms">
+              Почему твои проекты буксуют,<br />
+              а идеи остаются в заметках?
+            </h2>
+          </div>
+          <p class="section-sub reveal" style="--d:120ms">
+            Три сценария, которые знает каждый, кто пытался войти в разработку самостоятельно.
+            Проблема не в тебе — в подходе.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card reveal" style="--d:0ms">
+            <span class="problem-num">01</span>
+            <h3>Тонет в синтаксисе</h3>
+            <p>
+              Ты садишься писать первый скрипт, открываешь документацию и тонешь в синтаксисе.
+              Видишь тысячи строк чужого кода, зависимости, которые не работают, и ошибки.
+            </p>
+            <div class="consequence">
+              <div class="consequence-label">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12L13 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                Последствие
+              </div>
+              <p>Мотивация падает, проект бросается на этапе «Hello World», а до первого работающего прототипа — ещё минимум год.</p>
+            </div>
+          </article>
+
+          <article class="problem-card reveal" style="--d:100ms">
+            <span class="problem-num">02</span>
+            <h3>Зависит от подрядчиков</h3>
+            <p>
+              Есть классная идея для автоматизации отдела продаж, но ты не программист.
+              Идёшь к фрилансерам или в студию за парсером или внутренней CRM.
+            </p>
+            <div class="consequence">
+              <div class="consequence-label">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                Последствие
+              </div>
+              <p>Сроки от 3 месяцев и ценник от 300 000 ₽. Качество не контролируешь, а любая правка стоит денег и времени.</p>
+            </div>
+          </article>
+
+          <article class="problem-card reveal" style="--d:200ms">
+            <span class="problem-num">03</span>
+            <h3>Ломается сложный проект</h3>
+            <p>
+              Ты уже используешь нейросети, но при попытке сделать сложный SaaS всё ломается.
+              Просишь ИИ написать код, копируешь в редактор — он не компилируется и ломает архитектуру.
+            </p>
+            <div class="consequence">
+              <div class="consequence-label">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 9v4M12 17h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10.3 3.9L2.4 18a2 2 0 001.7 3h15.8a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+                Последствие
+              </div>
+              <p>Дни уходят на отладку кода, который не можешь прочитать. В итоге проект просто удаляется.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOLUTION ================= -->
+    <section class="section section-dark solution" id="solution" aria-labelledby="solution-title">
+      <div class="orb orb-dark-1" data-parallax="0.1" aria-hidden="true"></div>
+      <div class="orb orb-dark-2" data-parallax="-0.06" aria-hidden="true"></div>
+      <div class="section-noise" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div class="eyebrow eyebrow-dark reveal"><span class="dot"></span> Как это работает</div>
+          <h2 class="reveal" id="solution-title" style="--d:60ms">
+            Как мы закрываем<br />
+            <span class="grad">эти проблемы</span> на курсе
+          </h2>
+          <p class="section-sub reveal" style="--d:120ms">
+            «Архитектор на Claude Code» — это не про заучивание команд.
+            Это про управление ИИ-командой, которая пишет код за тебя.
+          </p>
+        </div>
+
+        <div class="solution-grid">
+          <article class="solution-card reveal" style="--d:0ms">
+            <div class="solution-top">
+              <span class="solution-index">01</span>
+              <span class="solution-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M18 16l.9 2.1L21 19l-2.1.9L18 22l-.9-2.1L15 19l2.1-.9L18 16z" fill="currentColor"/></svg>
+              </span>
+            </div>
+            <h3>Промпты-архитекторы</h3>
+            <p>
+              Учим тебя писать промпты-архитекторы для Claude Code. Ты получаешь готовый,
+              работающий код с первого раза — минуя стадию тупика в документации и зубрёжки синтаксиса.
+            </p>
+            <div class="solution-result">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Готовый код с первого раза
+            </div>
+          </article>
+
+          <article class="solution-card reveal" style="--d:120ms">
+            <div class="solution-top">
+              <span class="solution-index">02</span>
+              <span class="solution-icon">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M3 9h18M8 13h4M8 16.5h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <h3>Шаблоны бизнес-логики</h3>
+            <p>
+              Даём шаблоны бизнес-логики и алгоритм общения с ИИ как с джуниором. Ты собираешь
+              внутренние CRM и парсеры за 2 недели, экономя сотни тысяч рублей на фрилансерах.
+            </p>
+            <div class="solution-result">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              CRM и парсеры за 2 недели
+            </div>
+          </article>
+
+          <article class="solution-card reveal" style="--d:240ms">
+            <div class="solution-top">
+              <span class="solution-index">03</span>
+              <span class="solution-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M8 3h8l4 4v14H4V3h4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 14l2.5 2.5L16 11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3>Модульный код и тесты</h3>
+            <p>
+              Показываем, как заставить Claude Code писать модульный код и самостоятельно его
+              тестировать. Ты создаёшь сложные веб-проекты, которые не разваливаются при добавлении новых функций.
+            </p>
+            <div class="solution-result">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Код, который живёт долго
+            </div>
+          </article>
+        </div>
+
+        <p class="solution-quote reveal" style="--d:120ms">
+          Ты не учишь синтаксис.<br />
+          Ты учишься <span class="grad">управлять</span>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= PROGRAM ================= -->
+    <section class="section program" id="program" aria-labelledby="program-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <div class="eyebrow reveal"><span class="dot"></span> Программа</div>
+            <h2 class="reveal" id="program-title" style="--d:60ms">
+              Курс «Архитектор на Claude Code»:<br />
+              от идеи до работающего веб-продукта
+            </h2>
+          </div>
+          <p class="section-sub reveal" style="--d:120ms">
+            Никакой воды и академической теории. Только рабочие промпты, шаблоны и личный разбор твоей задачи.
+          </p>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card bento-main reveal">
+            <div class="bento-badge">12 модулей</div>
+            <h3>Full-stack через промпты</h3>
+            <p>
+              Фронтенд, бэкенд и базы данных — исключительно через промпты для Claude Code.
+              От первой команды до проекта, который можно показать клиенту.
+            </p>
+
+            <div class="module-grid" aria-hidden="true">
+              <span>01</span><span>02</span><span>03</span><span>04</span>
+              <span>05</span><span>06</span><span>07</span><span>08</span>
+              <span>09</span><span>10</span><span>11</span><span>12</span>
+            </div>
+
+            <div class="bento-foot">
+              <span class="bento-foot-label">Стек</span>
+              <span class="tag">Frontend</span>
+              <span class="tag">Backend</span>
+              <span class="tag">Базы данных</span>
+              <span class="tag">Деплой</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal" style="--d:100ms">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="3" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="14" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="14" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.7"/></svg>
+            </div>
+            <div class="bento-badge">5 шаблонов</div>
+            <h3>Готовые бизнес-приложения</h3>
+            <p>CRM, дашборды и парсеры, которые ты адаптируешь под свои задачи за один вечер.</p>
+            <div class="tag-row">
+              <span class="tag">CRM</span>
+              <span class="tag">Дашборд</span>
+              <span class="tag">Парсер</span>
+            </div>
+            <div class="bento-note">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12L13 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              Адаптация под задачу — за вечер
+            </div>
+          </article>
+
+          <article class="bento-card reveal" style="--d:200ms">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M16 8h5M18.5 5.5v5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <div class="bento-badge">Личный разбор</div>
+            <h3>Ментор-разработчик</h3>
+            <p>Разбираем твой пет-проект или бизнес-задачу и выдаём пошаговый план реализации.</p>
+            <div class="mentor-row">
+              <div class="mentor-avatar" aria-hidden="true">М</div>
+              <div>
+                <strong>Ментор-разработчик</strong>
+                <span>Аудит → план → реализация</span>
+              </div>
+              <span class="mentor-status"><i></i> online</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="path" aria-label="Путь на курсе">
+          <div class="path-step reveal" style="--d:0ms">
+            <span class="path-num">01</span>
+            <h3>Идея</h3>
+            <p>Твоя бизнес-задача или пет-проект</p>
+          </div>
+          <div class="path-line" aria-hidden="true"><span></span></div>
+          <div class="path-step reveal" style="--d:100ms">
+            <span class="path-num">02</span>
+            <h3>Промпт-архитектура</h3>
+            <p>Ставим задачу ИИ как тимлид</p>
+          </div>
+          <div class="path-line" aria-hidden="true"><span></span></div>
+          <div class="path-step reveal" style="--d:200ms">
+            <span class="path-num">03</span>
+            <h3>Сборка с агентом</h3>
+            <p>Claude Code пишет и тестирует код</p>
+          </div>
+          <div class="path-line" aria-hidden="true"><span></span></div>
+          <div class="path-step reveal" style="--d:300ms">
+            <span class="path-num path-num--accent">04</span>
+            <h3>Рабочий продукт</h3>
+            <p>MVP, CRM или сервис для клиентов</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AUDIENCE ================= -->
+    <section class="section audience" id="audience" aria-labelledby="audience-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div class="eyebrow reveal"><span class="dot"></span> Кому подойдёт</div>
+          <h2 class="reveal" id="audience-title" style="--d:60ms">Ты на своём месте, если</h2>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience-card glass reveal" style="--d:0ms">
+            <span class="audience-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4L12 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Новичкам без кода</h3>
+            <p>Не нужно знать синтаксис. Начнёшь с нуля и дойдёшь до первого работающего продукта.</p>
+          </article>
+
+          <article class="audience-card glass reveal" style="--d:100ms">
+            <span class="audience-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 20h18M6 20V10M11 20V5M16 20v-7M21 20V8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Предпринимателям</h3>
+            <p>Собери MVP или внутреннюю CRM без найма разработчиков, студий и долгих согласований.</p>
+          </article>
+
+          <article class="audience-card glass reveal" style="--d:200ms">
+            <span class="audience-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3a5 5 0 015 5c0 2-1 3-1.8 4.2-.5.8-.7 1.5-.7 2.3H9.5c0-.8-.2-1.5-.7-2.3C8 11 7 10 7 8a5 5 0 015-5z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 18h5M10.5 21h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Тем, кто уже пробовал ИИ</h3>
+            <p>Наведём порядок в хаосе промптов: от «почти работает» — к стабильному результату.</p>
+          </article>
+
+          <article class="audience-card glass reveal" style="--d:300ms">
+            <span class="audience-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="7" width="18" height="13" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18" stroke="currentColor" stroke-width="1.7"/></svg>
+            </span>
+            <h3>Фрилансерам и специалистам</h3>
+            <p>Добавь в услуги разработку сайтов, ботов и автоматизаций — без команды и подрядчиков.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRICING ================= -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="orb orb-price" data-parallax="0.06" aria-hidden="true"></div>
+      <div class="container">
+        <div class="pricing-panel glass reveal">
+          <div class="pricing-left">
+            <div class="eyebrow"><span class="dot"></span> Поток стартует 20 ноября</div>
+            <h2 id="pricing-title">
+              Цена <span class="grad">29 999 ₽</span><br />
+              фиксируется только для этого потока
+            </h2>
+            <p class="pricing-desc">
+              После закрытия набора стоимость вырастет до 45 000 ₽. Мы физически ограничиваем
+              количество мест — для качественной ручной проверки ваших домашних заданий и кода.
+            </p>
+
+            <div class="countdown" data-countdown aria-label="До старта потока">
+              <div class="cd-box"><strong data-unit="days">00</strong><span>дней</span></div>
+              <div class="cd-dots">:</div>
+              <div class="cd-box"><strong data-unit="hours">00</strong><span>часов</span></div>
+              <div class="cd-dots">:</div>
+              <div class="cd-box"><strong data-unit="minutes">00</strong><span>минут</span></div>
+              <div class="cd-dots">:</div>
+              <div class="cd-box"><strong data-unit="seconds">00</strong><span>секунд</span></div>
+            </div>
+
+            <div class="seats">
+              <div class="seats-head">
+                <span>Осталось <b>14 мест</b> по старой цене</span>
+                <span>36 / 50 занято</span>
+              </div>
+              <div class="seats-bar"><span style="--w:72%"></span></div>
+              <p class="seats-note">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                Доступ к платформе и первому модулю открывается сразу после оплаты.
+              </p>
+            </div>
+          </div>
+
+          <div class="price-card">
+            <div class="price-card-glow" aria-hidden="true"></div>
+            <div class="price-label">Стоимость участия</div>
+            <div class="price-row">
+              <span class="price-old">45 000 ₽</span>
+              <span class="price-discount">−33%</span>
+            </div>
+            <div class="price-main">29 999 <span>₽</span></div>
+            <div class="price-sub">единоразовый платёж · доступ сразу</div>
+
+            <ul class="price-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                12 модулей по созданию full-stack приложений
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                5 готовых шаблонов бизнес-приложений
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Личный разбор проекта с ментором-разработчиком
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Пошаговый план реализации твоей задачи
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Гарантия возврата 100% после первого модуля
+              </li>
+            </ul>
+
+            <button class="btn btn-primary btn-block btn-lg js-open-modal" type="button">
+              Забрать курс и начать кодить
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+
+            <p class="price-note">
+              Осталось 14 мест по старой цене. После 20 ноября — 45 000 ₽.
+            </p>
+          </div>
+        </div>
+
+        <div class="guarantee glass reveal" style="--d:100ms">
+          <div class="guarantee-badge">
+            <strong>100%</strong>
+            <span>возврат</span>
+          </div>
+          <div class="guarantee-text">
+            <h3>Снятие риска: ты ничего не теряешь</h3>
+            <p>
+              Если после прохождения первого модуля ты не соберёшь свой первый рабочий веб-сервис
+              и не поймёшь, как управлять Claude Code — мы вернём 100% стоимости без лишних вопросов и бюрократии.
+            </p>
+          </div>
+          <div class="guarantee-shield" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5l8 3.5v5.5c0 5.2-3.4 9.3-8 11-4.6-1.7-8-5.8-8-11V6l8-3.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 12l2.4 2.4 4.6-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div class="eyebrow reveal"><span class="dot"></span> Вопросы</div>
+          <h2 class="reveal" id="faq-title" style="--d:60ms">Отвечаем на главное</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>
+              <span>Нужно ли уметь программировать?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer"><div>
+              Нет. Мы не учим писать код руками — мы учим управлять ИИ-агентом, который пишет его за тебя.
+              Ты ставишь задачу человеческим языком и проверяешь результат, как тимлид.
+            </div></div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Что я соберу к концу курса?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer"><div>
+              MVP или внутреннюю CRM, парсер, дашборд — рабочее приложение под твою задачу.
+              5 готовых шаблонов адаптируешь под себя, а финальный проект разберёшь с ментором-разработчиком
+              и получишь пошаговый план реализации.
+            </div></div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Как проходит личный разбор проекта?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer"><div>
+              Ты приносишь свой пет-проект или бизнес-задачу. Ментор-разработчик разбирает её,
+              показывает архитектуру решения и выдаёт пошаговый план, по которому ты собираешь продукт
+              вместе с Claude Code.
+            </div></div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Что будет после 20 ноября?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer"><div>
+              Набор закроется, а стоимость вырастет с 29 999 ₽ до 45 000 ₽. Количество мест ограничено
+              физически — нам важно вручную проверять домашние задания и код каждого студента.
+            </div></div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Что если у меня не получится?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer"><div>
+              Если после первого модуля ты не соберёшь первый рабочий веб-сервис и не поймёшь,
+              как управлять Claude Code, — вернём 100% стоимости без лишних вопросов и бюрократии.
+            </div></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="section final-cta-section" aria-labelledby="final-title">
+      <div class="container">
+        <div class="final-cta reveal">
+          <div class="final-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="final-spark spark-1" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="final-spark spark-2" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+
+          <div class="final-badge">
+            <span class="dot"></span>
+            Осталось 14 мест · старт 20 ноября
+          </div>
+          <h2 id="final-title">
+            Хватит откладывать идеи.<br />
+            Собери первый продукт уже сегодня.
+          </h2>
+          <p>
+            Доступ к платформе и первому модулю открывается сразу после оплаты.
+            Через 4 недели у тебя будет работающий веб-продукт, а не папка с заметками.
+          </p>
+          <div class="final-actions">
+            <button class="btn btn-light btn-lg js-open-modal" type="button">
+              Забрать курс за 29 999 ₽
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <a class="btn btn-outline-light btn-lg" href="#program">Смотреть программу</a>
+          </div>
+          <div class="final-note">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Гарантия возврата 100% после первого модуля
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5v19M2.5 12h19M5.2 5.2l13.6 13.6M18.8 5.2L5.2 18.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <span class="logo-text">Архитектор<span>на Claude Code</span></span>
+        </a>
+        <p>Практический курс по вайб-кодингу. Управляй ИИ-агентами как тимлид и собирай продукты без знания синтаксиса.</p>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-title">Курс</span>
+        <a href="#program">Программа</a>
+        <a href="#pricing">Стоимость</a>
+        <a href="#faq">Вопросы</a>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-title">Связь</span>
+        <a href="tel:+79393283812">+7 (939) 328-38-12</a>
+        <a href="mailto:care@zerocoder.ru">care@zerocoder.ru</a>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 «Архитектор на Claude Code». Все права защищены.</span>
+      <a href="privacy.html">Политика обработки персональных данных</a>
+      <span>Сделано для тех, кто выбирает скорость.</span>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky CTA -->
+  <div class="mobile-cta" aria-hidden="true">
+    <div class="mobile-cta-price">
+      <span>29 999 ₽</span>
+      <small>вместо 45 000 ₽ · 14 мест</small>
+    </div>
+    <button class="btn btn-primary js-open-modal" type="button">Забрать курс</button>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="enroll-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Закрыть" data-close-modal>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <div class="modal-content" data-modal-form-wrap>
+        <span class="eyebrow"><span class="dot"></span> Поток 20 ноября · 14 мест</span>
+        <h2 id="modal-title">Забронировать место<br />по цене 29 999 ₽</h2>
+        <p class="modal-sub">
+          Оставь контакты — вышлем программу, условия и ссылку на оплату.
+          Место закрепляется за тобой после подтверждения.
+        </p>
+
+        <form class="modal-form" data-modal-form novalidate>
+          <div class="hp-field" aria-hidden="true">
+            <label>
+              Не заполняйте это поле
+              <input type="text" name="company" tabindex="-1" autocomplete="off" />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Как тебя зовут</span>
+            <input type="text" name="name" placeholder="Александр" autocomplete="name" maxlength="80" required />
+          </label>
+          <label class="field">
+            <span>Telegram или e-mail</span>
+            <input type="text" name="contact" placeholder="@username или mail@example.com" autocomplete="email" maxlength="120" required />
+          </label>
+          <label class="field">
+            <span>Что хочешь собрать? <em>(необязательно)</em></span>
+            <textarea name="goal" rows="3" maxlength="1000" placeholder="Например: внутреннюю CRM для отдела продаж"></textarea>
+          </label>
+
+          <label class="checkbox-field">
+            <input type="checkbox" name="consent" value="yes" required />
+            <span>
+              Даю согласие на обработку персональных данных и принимаю
+              <a href="privacy.html" target="_blank" rel="noopener">политику конфиденциальности</a>.
+            </span>
+          </label>
+
+          <button class="btn btn-primary btn-block btn-lg" type="submit">
+            <span data-submit-label>Забронировать место</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form-note">Данные используются только для связи по заявке. Спам и рекламные рассылки — нет.</p>
+          <p class="form-error" data-form-error role="alert"></p>
+
+          <div class="form-fallback" data-form-fallback hidden>
+            <p>Если отправить заявку не получается, напиши нам напрямую:</p>
+            <div class="form-fallback-links">
+              <a data-fallback-email href="mailto:care@zerocoder.ru">care@zerocoder.ru</a>
+              <a data-fallback-phone href="tel:+79393283812">+7 (939) 328-38-12</a>
+              <a data-fallback-telegram href="#" hidden target="_blank" rel="noopener">Telegram</a>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="modal-success" data-modal-success hidden>
+        <div class="success-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h2>Заявка принята!</h2>
+        <p>Мы свяжемся с тобой в течение дня, отправим программу и закрепим место в потоке.</p>
+        <div class="success-meta">
+          <span>Старт потока</span>
+          <strong>20 ноября</strong>
+        </div>
+        <button class="btn btn-ghost" type="button" data-close-modal>Вернуться на сайт</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
