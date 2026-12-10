@@ -138,6 +138,11 @@ SiteClaude/
 ├── script.js                  # Интерактив и отправка формы
 ├── config.js                  # Endpoint, версия согласия, контакты
 ├── privacy.html               # Политика обработки персональных данных
+├── package.json               # Метаданные и команда запуска для Railway
+├── server.js                  # Минимальный Node.js static-сервер
+├── Procfile                   # Подсказка запуска для некоторых хостингов
+├── railway.json               # Конфигурация деплоя на Railway
+├── AGENTS.md                  # Правила работы для ИИ-агентов
 ├── FORM-SETUP.md              # Инструкция по подключению Google Таблицы
 ├── screenshots/
 │   └── *.png                  # Скриншоты для README
@@ -150,26 +155,47 @@ SiteClaude/
 
 ## Быстрый старт
 
-### Вариант 1. Открыть файл напрямую
+### Вариант 2. Локальный запуск через Node.js
+
+```bash
+npm start
+```
+
+Открой `http://localhost:3000`.
+
+Сервер `server.js` не имеет зависимостей и использует переменную `PORT`, если хостинг её передаёт.
+
+### Вариант 3. Просто открыть файл
 
 Достаточно открыть `index.html` в браузере.
 
-### Вариант 2. Локальный сервер (рекомендуется)
-
-```bash
-# Python
-python -m http.server 8000
-
-# Node.js
-npx serve .
-
-# PowerShell
-Start-Process powershell -ArgumentList "-Command", "Invoke-Item http://localhost:8000"
-```
-
-Затем откройте `http://localhost:8000`.
-
 > Пока `formEndpoint` в `config.js` пуст, форма работает в демо-режиме: показывает успех, но не отправляет данные. В консоли браузера появится предупреждение.
+
+---
+
+## Деплой на Railway
+
+Репозиторий подготовлен для GitHub-деплоя на Railway:
+
+1. Railway использует Nixpacks и обнаружит Node.js по `package.json`.
+2. Сервис запустит `node server.js`.
+3. Статические файлы раздаёт `server.js`.
+4. В `railway.json` указан `startCommand`, health-check на `/` и политика перезапуска.
+
+Порядок действий:
+
+1. Залогинься на Railway через GitHub.
+2. Выбери **New project → GitHub**.
+3. Подключи репозиторий `smetnik007/architect-claude-code`.
+4. Дождись сборки.
+5. В сервисе открой **Settings → Networking**.
+6. Нажми **Generate Public Domain**.
+7. Открой полученный HTTPS-адрес и проверь:
+   - лендинг открывается;
+   - `privacy.html` открывается;
+   - форма отправляет заявку;
+   - в Google Таблице появляется строка.
+
 
 ---
 

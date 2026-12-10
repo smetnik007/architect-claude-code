@@ -1,3 +1,7 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
 # Системные файлы
 Thumbs.db
 .DS_Store
