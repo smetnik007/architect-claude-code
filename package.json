@@ -2,11 +2,9 @@
   "name": "architect-claude-code",
   "version": "1.0.0",
   "private": true,
-  "description": "Статический лендинг курса «Архитектор на Claude Code» с адаптером для Railway.",
-  "main": "server.js",
+  "description": "Статический лендинг курса «Архитектор на Claude Code».",
   "scripts": {
-    "start": "node server.js",
-    "build": "echo Netlify static build does not need compilation"
+    "build": "echo Netlify static site: no compilation required"
   },
   "engines": {
     "node": ">=18"
