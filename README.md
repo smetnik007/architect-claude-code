@@ -142,6 +142,8 @@ SiteClaude/
 ├── server.js                  # Минимальный Node.js static-сервер
 ├── Procfile                   # Подсказка запуска для некоторых хостингов
 ├── railway.json               # Конфигурация деплоя на Railway
+├── netlify.toml               # Конфигурация деплоя на Netlify
+├── .nojekyll                  # Отключает Jekyll-обработку на Netlify
 ├── AGENTS.md                  # Правила работы для ИИ-агентов
 ├── FORM-SETUP.md              # Инструкция по подключению Google Таблицы
 ├── screenshots/
@@ -172,6 +174,33 @@ npm start
 > Пока `formEndpoint` в `config.js` пуст, форма работает в демо-режиме: показывает успех, но не отправляет данные. В консоли браузера появится предупреждение.
 
 ---
+
+---
+
+## Деплой на Netlify
+
+Проект настроен для Netlify:
+
+```toml
+[build]
+  command = "npm run build"
+  publish = "."
+```
+
+Порядок деплоя из GitHub:
+
+1. Авторизуйся на Netlify через GitHub.
+2. Выбери **Import project from GitHub**.
+3. Укажи репозиторий `architect-claude-code`.
+4. Если Netlify спросит сборку, используй значения из `netlify.toml`:
+   - build command: `npm run build`;
+   - publish directory: `.`;
+   - no build step required; сайт статический.
+5. Дождись окончания деплоя.
+6. Открой Netlify-домен и проверь:
+   - `index.html`;
+   - `privacy.html`;
+   - отправку формы в Google Таблицу.
 
 ## Деплой на Railway
 
